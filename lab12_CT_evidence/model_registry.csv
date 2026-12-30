@@ -1,0 +1,3 @@
+version,model_version,aliases,data_versions,train_rows,holdout_f1,test_f1,test_accuracy,gate,test_fingerprint
+1,1.0.0,previous,base,8000,0.909,0.909,0.986,n/a (initial),39c65184dadcbdf3
+2,1.1.0,"challenger, champion","base,batch_2026_12_a,batch_2026_12_b",8800,0.97,0.883,0.982,passed,39c65184dadcbdf3

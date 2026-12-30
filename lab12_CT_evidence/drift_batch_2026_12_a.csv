@@ -1,0 +1,7 @@
+feature,psi,level
+Current_Speed_Z_Score,0.039,stable
+Current_vs_Hist_Mean_Diff,0.017,stable
+Hist_Mean_Lag,0.009,stable
+Insurance_Type,0.005,stable
+Visit_Type,0.007,stable
+Is_Fraud,0.0,stable

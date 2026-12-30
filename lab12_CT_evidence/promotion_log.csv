@@ -1,0 +1,6 @@
+time,champion,previous,note
+2026-12-23T23:44:21+00:00,1,-,"decision by Mr ML Eng: PROMOTE (challenger v2; gate passed; test diff -0.004, McNemar p 0.22)"
+2026-12-23T23:44:58+00:00,2,1,promotion
+2026-12-23T23:45:05+00:00,1,2,rollback: simulated deterioration (2.25 s)
+2026-12-23T23:45:07+00:00,2,1,restore decided champion
+2026-12-23T23:45:09+00:00,2,1,drill finished: aliases restored

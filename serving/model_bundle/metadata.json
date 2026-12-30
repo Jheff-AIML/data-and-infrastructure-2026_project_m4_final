@@ -1,0 +1,74 @@
+{
+  "model_name": "healthcare-fraud-mlp",
+  "model_version": "1.0.0",
+  "created_at": "2026-12-22T03:13:43+00:00",
+  "model": {
+    "architecture": "fraud-mlp-3x256-relu-logit-v1",
+    "framework": "pytorch",
+    "input_size": 55,
+    "hidden_size": 256,
+    "n_layers": 3,
+    "dropout": 0.4,
+    "activation": "relu",
+    "output": "logit (apply sigmoid once)",
+    "feature_order": [
+      "Diagnosis_Code",
+      "Procedure_Code",
+      "Insurance_Type",
+      "Visit_Type",
+      "Provider_Specialty",
+      "Patient_State",
+      "Claim_Amount",
+      "Approved_Amount",
+      "Number_of_Claims_Per_Provider_Monthly",
+      "Length_of_Stay",
+      "Chronic_Condition_Flag",
+      "Prior_Visits_12m",
+      "Hist_Pct_Fast_Claims",
+      "Hist_Mean_Lag",
+      "Hist_Lag_Std",
+      "Current_vs_Hist_Mean_Diff",
+      "Current_Speed_Z_Score",
+      "Submission_Month",
+      "Is_Submission_Weekend"
+    ],
+    "decision_threshold": 0.5,
+    "positive_class": "fraud"
+  },
+  "training": {
+    "data": "gs://<your_gold_bucket>/2026-11-05/gold",
+    "data_version": "54564276d7d85efb629d2b1ffda4a1724dd8b316a20f38b012308c91e0db5e9b",
+    "train_rows": 8000,
+    "dev_rows": 1000,
+    "hyperparameters": {
+      "learning_rate": 0.0003,
+      "dropout": 0.4,
+      "batch_size": 64,
+      "seed": 42,
+      "max_epochs": 200,
+      "early_stop_patience": 10,
+      "epochs_ran": 22
+    },
+    "mlflow_run_id": "9821e60963e147a39df9d1901c0dc1da"
+  },
+  "evaluation": {
+    "split": "dev",
+    "accuracy": 0.983,
+    "f1": 0.8944,
+    "recall": 0.8675,
+    "precision": 0.9231,
+    "roc_auc": 0.9945,
+    "majority_baseline_accuracy": 0.917
+  },
+  "artifact": {
+    "model_file": "model.pt",
+    "model_sha256": "22f25764ea21edbf8a88f841ee785d82fed19ca1169b5b4e3730b118f31be13f"
+  },
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.4.6"
+  },
+  "intended_use": "Fraud scoring of healthcare insurance claims (SETU module project).",
+  "limitations": "Synthetic training data (Kaggle healthcare fraud); gold features are post-imputation and amounts are log1p-transformed (D13); not for real decisions about people."
+}

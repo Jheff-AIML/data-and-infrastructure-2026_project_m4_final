@@ -1,0 +1,25 @@
+{
+  "task": "final-evaluation",
+  "test_fingerprint": "54564276d7d85efb629d2b1ffda4a1724dd8b316a20f38b012308c91e0db5e9b",
+  "test_rows": 1000,
+  "models": {
+    "winner": {
+      "version": "m3-winner",
+      "data": [
+        "base"
+      ],
+      "rows": 8000
+    },
+    "v2": {
+      "version": "1.1.0",
+      "data": [
+        "base",
+        "batch_2026_12_a",
+        "batch_2026_12_b"
+      ],
+      "rows": 8800
+    }
+  },
+  "built": "2026-12",
+  "decided_by": "Mr ML Eng"
+}

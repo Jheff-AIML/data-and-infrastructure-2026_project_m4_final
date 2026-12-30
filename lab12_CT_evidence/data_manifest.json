@@ -1,0 +1,23 @@
+{
+  "test_fingerprint": "39c65184dadcbdf3",
+  "versions": {
+    "base": {
+      "rows": 8000,
+      "fingerprint": "f0168518c50a7acf",
+      "source": "gs://<your_gold_bucket>/2026-11-05/gold (train split)",
+      "added": "Sprint 1"
+    },
+    "batch_2026_12_a": {
+      "rows": 400,
+      "fingerprint": "b527f11843c42f9b",
+      "source": "M2 gold dev split (D-M4-2/5)",
+      "added": "2026-12-23T23:42:00+00:00"
+    },
+    "batch_2026_12_b": {
+      "rows": 400,
+      "fingerprint": "867737250f8500cb",
+      "source": "M2 gold dev split (D-M4-2/5)",
+      "added": "2026-12-23T23:42:02+00:00"
+    }
+  }
+}

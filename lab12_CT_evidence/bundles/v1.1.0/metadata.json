@@ -1,0 +1,77 @@
+{
+ "model_name": "healthcare-fraud-mlp",
+ "model_version": "1.1.0",
+ "created_at": "2026-12-23T23:42:15+00:00",
+ "model": {
+  "architecture": "fraud-mlp-3x256-relu-logit-v1",
+  "framework": "pytorch",
+  "input_size": 55,
+  "hidden_size": 256,
+  "n_layers": 3,
+  "dropout": 0.4,
+  "activation": "relu",
+  "output": "logit (apply sigmoid once)",
+  "feature_order": [
+   "Diagnosis_Code",
+   "Procedure_Code",
+   "Insurance_Type",
+   "Visit_Type",
+   "Provider_Specialty",
+   "Patient_State",
+   "Claim_Amount",
+   "Approved_Amount",
+   "Number_of_Claims_Per_Provider_Monthly",
+   "Length_of_Stay",
+   "Chronic_Condition_Flag",
+   "Prior_Visits_12m",
+   "Hist_Pct_Fast_Claims",
+   "Hist_Mean_Lag",
+   "Hist_Lag_Std",
+   "Current_vs_Hist_Mean_Diff",
+   "Current_Speed_Z_Score",
+   "Submission_Month",
+   "Is_Submission_Weekend"
+  ],
+  "decision_threshold": 0.5,
+  "positive_class": "fraud"
+ },
+ "training": {
+  "data_versions": [
+   "base",
+   "batch_2026_12_a",
+   "batch_2026_12_b"
+  ],
+  "train_rows": 8800,
+  "hyperparameters": {
+   "learning_rate": 0.0003,
+   "dropout": 0.4,
+   "batch_size": 64,
+   "seed": 42,
+   "epochs": 22,
+   "early_stopping": false
+  },
+  "mlflow_run_id": "d36838d7af6a49deaa32f6fc7aace329"
+ },
+ "evaluation": {
+  "holdout": {
+   "accuracy": 0.995,
+   "f1": 0.9697,
+   "recall": 0.9412,
+   "precision": 1.0,
+   "roc_auc": 0.999
+  },
+  "test": {
+   "accuracy": 0.982,
+   "f1": 0.8831,
+   "recall": 0.8193,
+   "precision": 0.9577,
+   "roc_auc": 0.9952
+  }
+ },
+ "artifact": {
+  "model_file": "model.pt",
+  "model_sha256": "12b5f194e1cfed9ab659186c8818f7be514d62ba8321d6b11e760e44f5f03305"
+ },
+ "intended_use": "Fraud scoring of healthcare insurance claims (SETU module project).",
+ "limitations": "Synthetic training data (Kaggle healthcare fraud); gold features are post-imputation and amounts are log1p-transformed (D13); not for real decisions about people."
+}

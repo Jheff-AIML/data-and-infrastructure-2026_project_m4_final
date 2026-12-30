@@ -1,0 +1,2 @@
+accuracy_v1,accuracy_v2,difference,ci95_low,ci95_high,v1_right_v2_wrong,v2_right_v1_wrong,mcnemar_p
+0.986,0.982,-0.004,-0.009,0.001,5,1,0.2188

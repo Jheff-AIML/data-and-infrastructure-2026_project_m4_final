@@ -1,0 +1,7 @@
+check,passed,detail
+artifact audit passes,True,"no NaN/Inf, expected shapes"
+loads in the Lab 10 service,True,/health model_loaded
+service = notebook (parity),True,max diff 5.0e-07
+holdout F1 >= champion - 0.03,True,0.970 vs 0.909
+holdout ROC AUC >= champion - 0.03,True,0.999 vs 0.999
+holdout accuracy >= champion - 0.02,True,0.995 vs 0.985

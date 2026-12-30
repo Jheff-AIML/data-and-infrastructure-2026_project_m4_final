@@ -1,0 +1,12 @@
+check,passed,detail
+schema: all 19 features + label present,True,ok
+Submission_Month in 1-12,True,0 rows fail
+"Chronic_Condition_Flag in {0,1}",True,0 rows fail
+"Is_Submission_Weekend in {0,1}",True,0 rows fail
+Claim_Amount >= 0,True,0 rows fail
+Approved_Amount >= 0,True,0 rows fail
+counts/amounts >= 0,True,0 rows fail
+"label Is_Fraud in {0,1}",True,0 rows fail
+no duplicates inside the batch,True,0 duplicates
+no rows we already have,True,0 already known
+no overlap with the TEST set (leakage),True,0 test rows

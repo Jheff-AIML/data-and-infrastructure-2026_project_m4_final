@@ -1,0 +1,2 @@
+model_a,model_b,acc_winner,acc_v2,diff_ci95_low,diff_ci95_high,winner_right_v2_wrong,winner_wrong_v2_right,mcnemar_p,test_rows
+M3 winner,v2 (CT),0.984,0.982,-0.0030000000000000027,0.007000000000000006,4,2,0.6830913983096086,1000
