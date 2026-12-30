@@ -17,7 +17,7 @@ Sprint 1 rubric content.
   in this folder - full copy, sanitised (all GCS paths are `{bucket_name}` placeholders).
 
   **Exhibit copy** - the canonical module and full report live in the graded
-  [Sprint 1 milestone repo](.../data-and-infrastructure-2026_project_m1); this copy is a
+  [Sprint 1 milestone repo](https://github.com/Jheff-AIML/data-and-infrastructure-2026_project_m1); this copy is a
   consolidated record so the capstone holds the complete Sprint 1 story.
 - **Gold pipeline + split + provenance (sha256 manifest, versioning):** `Milestone_Two.ipynb`
   in `sprint2_pipeline/` (the bronze/silver/gold build, 80/10/10 stratified split with
@@ -25,7 +25,7 @@ Sprint 1 rubric content.
 - **Gold dataset + manifest (the reviewer data):** `lab12_CT_offline/` ships the 10,000-row
   gold CSV + its sha256 `54564276...` manifest.
 - **Canonical graded repo:** the Sprint 2 milestone repo
-  ([.../data-and-infrastructure-2026_project_m2](.../data-and-infrastructure-2026_project_m2)).
+  ([data-and-infrastructure-2026_project_m2](https://github.com/Jheff-AIML/data-and-infrastructure-2026_project_m2)).
 
 ## Note on M1
 Sprint 1 in the final project trace is the rubric's Sprint-1 category, realised cumulatively

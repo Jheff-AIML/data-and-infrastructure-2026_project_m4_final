@@ -4,7 +4,7 @@ Full-capability exhibit for the Sprint 3 (model training, hyperparameter search,
 milestone.
 
 **Exhibit copy** - the canonical module and full report live in the graded
-[Sprint 3 milestone repo](.../data-and-infrastructure-2026_project_m3); this folder is a
+[Sprint 3 milestone repo](https://github.com/Jheff-AIML/data-and-infrastructure-2026_project_m3); this folder is a
 consolidated copy so the capstone repo is self-contained.
 
 ## Contents

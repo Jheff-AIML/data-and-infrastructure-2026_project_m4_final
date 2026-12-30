@@ -1,0 +1,21 @@
+# Repository-wide environment pins for the data-and-infrastructure capstone.
+# The four Sprint-4 notebooks install the packages they need inline (the primary run path);
+# this file is the consolidated whole-project reproducibility pin.
+# Version-verified entries (from the live serving / load-test runs) are pinned exactly.
+# The remaining notebook data-science package set is listed unpinned so pip resolves a
+# compatible version for the runtime.
+
+# --- serving / continuous-training (verified, pinned) ---
+fastapi==0.168.1
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
+numpy==2.4.6
+torch==2.14.1
+locust==2.48.0
+
+# --- notebooks / training / evaluation stack ---
+pandas
+scikit-learn
+mlflow
+matplotlib
+pytest

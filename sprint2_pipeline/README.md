@@ -3,7 +3,7 @@
 Full-capability exhibit for the Sprint 2 (EDA + ETL/ELT pipeline) milestone.
 
 **Exhibit copy** - the canonical module and full report live in the graded
-[Sprint 2 milestone repo](.../data-and-infrastructure-2026_project_m2); this folder is a
+[Sprint 2 milestone repo](https://github.com/Jheff-AIML/data-and-infrastructure-2026_project_m2); this folder is a
 consolidated copy so the capstone repo is self-contained.
 
 ## Contents
