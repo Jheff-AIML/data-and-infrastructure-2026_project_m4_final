@@ -1,4 +1,4 @@
-# data-and-infrastructure-2026_project_final
+# Capstone Report — Data Handling and Infrastructure for AI: A Healthcare Fraud Detection Pipeline
 
 **Consolidated final project — Capstone for the SETU *Data Handling & Infrastructure for AI* module.**
 
