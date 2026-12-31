@@ -1,6 +1,6 @@
 # Capstone Report — Data Handling and Infrastructure for AI: A Healthcare Fraud Detection Pipeline
 
-**Consolidated final project — Capstone for the SETU *Data Handling & Infrastructure for AI* module.**
+**Consolidated final project — Capstone for the SETU *Data Handling and Infrastructure for AI* module.**
 
 This project builds an end-to-end data-engineering and machine-learning pipeline that detects
 fraudulent healthcare insurance claims. It moves from raw claims data through a versioned storage
